@@ -1,22 +1,21 @@
-# Aplikasi Android
+# BKKSMK6
 
 ## Identitas
-- Nama: [Nama kamu]
-- Kelas: [Kelas kamu]
+ Nama: Restu Ardana
+ Kelas: XI RPL
 
-## Deskripsi
-Aplikasi Android yang menyediakan informasi mengenai lowongan pekerjaan, berita, dan perusahaan.
+
 
 ## Screenshots
 
 ### 1. Menu Lowongan
-![Menu Lowongan](screenshots/lowongan.png)
+![Menu Lowongan](screenshots/lowongan.jpeg)
 
 ### 2. Menu Berita
-![Menu Berita](screenshots/berita.png)
+![Menu Berita](screenshots/berita.jpeg)
 
 ### 3. Menu Perusahaan
-![Menu Perusahaan](screenshots/perusahaan.png)
+![Menu Perusahaan](screenshots/perusahaan.jpeg)
 
 ### 4. Halaman Detail
-![Halaman Detail](screenshots/detail.png)
+![Halaman Detail](screenshots/detail.jpeg)
