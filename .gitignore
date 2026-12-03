@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.ide
+.idea/
+.externalNativeBuild
+a/assetWizardSettings.xml
+.DS_Store
+/build
+/captures.cxx
+local.properties
+
+# Build files
+*/build/
+*.apk
+*.aab
+
+# Secrets
+secrets.properties
+keystore.properties
+.env
+.env.*
